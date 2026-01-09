@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>E-Commerce Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>My E-Commerce Store</h1>
+<p>Online Shopping Website</p>
+</header>
+
+<section class="products">
+<div class="card">
+<img src="">
+<h3>Mobile</h3>
+<p>Rs 30000</p>
+<button onclick="addToCart('Mobile',30000)">Add</button>
+</div>
+
+<div class="card">
+<img src="">
+<h3>Laptop</h3>
+<p>Rs 80000</p>
+<button onclick="addToCart('Laptop',80000)">Add</button>
+</div>
+
+<div class="card">
+<img src="">
+<h3>Headphones</h3>
+<p>Rs 5000</p>
+<button onclick="addToCart('Headphones',5000)">Add</button>
+</div>
+</section>
+
+<div class="cart">
+<h2>🛒 Cart</h2>
+<ul id="cartItems"></ul>
+<h3>Total: Rs <span id="total">0</span></h3>
+<button onclick="sendWhatsApp()">Order on WhatsApp</button>
+</div>
+
+<div class="payment">
+<h2>💳 Payment Details</h2>
+<p><b>Owner:</b> Ahmed Raza</p>
+<p><b>Easypaisa:</b> 03123616419</p>
+<p><b>JazzCash:</b> 03123616419</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
